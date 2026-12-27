@@ -5068,12 +5068,6 @@
                             "null"
                         ],
                         "format": "date-time"
-                    },
-                    "role_id": {
-                        "type": [
-                            "integer",
-                            "null"
-                        ]
                     }
                 },
                 "required": [
@@ -6975,12 +6969,6 @@
                             "null"
                         ],
                         "format": "date-time"
-                    },
-                    "role_id": {
-                        "type": [
-                            "integer",
-                            "null"
-                        ]
                     }
                 },
                 "title": "UpdateUserRequest"
